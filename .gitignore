@@ -1,0 +1,18 @@
+# Private research notes, transcripts, and unused scratch scripts
+01_*.md
+02_*.md
+03_*.md
+src/
+sim/mew_vs_momozono.ts
+sim/mew_vs_berry_ace_slv6.ts
+sim/biscuit_mc.py
+
+# Build artifacts, generated outputs, and caches
+_build/
+__pycache__/
+*.pyc
+figures/
+verification_data.json
+verification_report.md
+pokesleep_mew_thesis.md
+pokesleep_mew_thesis.pdf
